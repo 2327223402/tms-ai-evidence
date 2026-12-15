@@ -4,6 +4,8 @@
 
 智运运输管理系统是一款面向物流企业的 SaaS 软件系统，包含车务管理（司机、车辆、车队）、统一认证鉴权与 AI 智能助手等功能，基于 Spring Cloud 微服务架构，帮助物流企业统一管理运输资源、提升协作效率。
 
+完整项目源码：**https://github.com/2327223402/smart-tms**
+
 ## 技术架构
 
 Spring Boot · Spring Cloud Gateway · Nacos · OAuth2 · JWT · MyBatis-Plus · MySQL · Redis · Spring AI Alibaba · MCP · EasyExcel

@@ -8,8 +8,6 @@ import org.springframework.cloud.client.discovery.EnableDiscoveryClient;
  * <p>
  * 描述：AI 服务模块，集成 DashScope ChatModel 与 MCP 分布式能力
  * </p>
- * <p>版权：&copy;01星球</p>
- * <p>地址：01星球总部</p>
  *
  * @author 等待幸福
  * @version 1.0.0

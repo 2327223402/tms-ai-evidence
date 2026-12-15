@@ -34,6 +34,13 @@
 | swagger-api-docs.json | Knife4j 导出的 OpenAPI 3.0 规范，可一键导入 Apifox |
 | demo-api.ps1 | 演示脚本（可重复执行复现验收过程） |
 
+## 源码目录
+
+| 目录 | 说明 |
+|---|---|
+| src/tms-j6-ai | AI 智能助手模块（多智能体 + MCP 聚合 + Spring AI Alibaba），完整源码 |
+| src/tms-driver-query | 司机查询三接口摘录：司机列表（13 项动态筛选 + 企业隔离 + 嵌套条件组防 OR 越权）、司机详情、司机导出（批量 IN + Map 组装将 N+1 由 1+2N 降为固定 3 次 SQL）；含 controller/service/mapper/XML/DTO/entity 全套文件 |
+
 ## 验收时间
 
 2026-12-14
